@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-11-26T16:41:50.680435+00:00",
-  "latest_version": "13.0.13",
+  "updated_at": "2026-12-11T05:40:07.731644+00:00",
+  "latest_version": "13.0.15",
   "versions": [
+    {
+      "version": "13.0.15",
+      "date": "2026-12-11",
+      "title": "Wondershare PDFelement V13.0.15 is released!",
+      "sections": [
+        {
+          "title": "Updates",
+          "items": [
+            "The all-new AI Assistant delivers a smarter, faster, and smoother experience, helping you create and organize ideas with ease. · Enhanced Conversations: Enjoy more accurate understanding, smarter responses, and a cleaner, more intuitive interface. · Improved Mind Map Generation: Generate better mind maps with support for expanding and collapsing nodes, source tracing, and more. · Smart Commands: Automatically recognizes your prompts and opens the relevant AI features, making every action quick and effortless. Fixed some known issues and improved user experience."
+          ]
+        }
+      ],
+      "download_url": "https://download.wondershare.com/cbs_down/pdfelement-pro_13.0.15_full5239.exe",
+      "md5": "9dbd3f26939b2e4da1cb84d571b18feb",
+      "size": 214527000,
+      "size_mb": 204.6
+    },
     {
       "version": "13.0.13",
       "date": "2026-11-26",
