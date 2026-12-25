@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-11T05:40:07.731644+00:00",
-  "latest_version": "13.0.15",
+  "updated_at": "2026-12-25T10:06:06.121341+00:00",
+  "latest_version": "13.0.16",
   "versions": [
+    {
+      "version": "13.0.16",
+      "date": "2026-12-25",
+      "title": "Wondershare PDFelement V13.0.16 is released!",
+      "sections": [
+        {
+          "title": "Updates",
+          "items": [
+            "Optimized OCR settings: output modes are easier to distinguish, and OCR languages can be searched. Added descriptions to AI Assistant tools so you can quickly see what each feature does. XFA form fields now support copying and pasting text. Fixed some known issues and improved user experience."
+          ]
+        }
+      ],
+      "download_url": "https://download.wondershare.com/cbs_down/pdfelement-pro_13.0.16_full5239.exe",
+      "md5": "e9acf21071396c16a2f7f8e5d4d364d5",
+      "size": 217935856,
+      "size_mb": 207.8
+    },
     {
       "version": "13.0.15",
       "date": "2026-12-11",
