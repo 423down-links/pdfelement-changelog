@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-25T10:06:06.121341+00:00",
-  "latest_version": "13.0.16",
+  "updated_at": "2026-12-29T17:02:52.215411+00:00",
+  "latest_version": "13.0.17",
   "versions": [
+    {
+      "version": "13.0.17",
+      "date": "2026-12-29",
+      "title": "Wondershare PDFelement V13.0.17 is released!",
+      "sections": [
+        {
+          "title": "Updates",
+          "items": [
+            "Fixed some known issues and improved user experience."
+          ]
+        }
+      ],
+      "download_url": "https://download.wondershare.com/cbs_down/pdfelement-pro_13.0.17_full5239.exe",
+      "md5": "50c8a16002fe2dc1fd835ed306ec3ebf",
+      "size": 214640824,
+      "size_mb": 204.7
+    },
     {
       "version": "13.0.16",
       "date": "2026-12-25",
